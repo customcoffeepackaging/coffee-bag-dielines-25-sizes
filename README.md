@@ -13,10 +13,14 @@ Open-access structural packaging reference maintained by **[RoastVault Flexible 
    - [`data/25-standard-coffee-bag-sizes-2026.csv`](data/25-standard-coffee-bag-sizes-2026.csv)
    - [`data/25-standard-coffee-bag-sizes-2026.json`](data/25-standard-coffee-bag-sizes-2026.json)
 3. **Interactive Zero-Sign-Up Tools on RoastVault**:
-   - **[25-Size Instant USA & Canada DDP Pricing Calculator](https://www.customcoffeepackaging.com/coffee-bag-sizes-and-pricing)** — live Air DDP vs. Ocean DDP pricing, PE thickness auto-scaling, and multi-SKU splitting (`+$28`/extra SKU)
+   - **[25-Size Instant USA & Canada DDP Pricing Calculator](https://www.customcoffeepackaging.com/coffee-bag-sizes-and-pricing)** — live Air DDP vs. Ocean DDP pricing, PE thickness auto-scaling, and multi-SKU splitting (`+$30`/extra SKU)
    - **[Photorealistic Coffee Bag Preview Studio](https://www.customcoffeepackaging.com/coffee-bag-design-studio)** — upload your roastery logo and export free 1200×1200 HD PNG mockups
    - **[Full CAD Dielines & Interactive SVG Generator](https://www.customcoffeepackaging.com/coffee-bag-dieline-templates)** — custom mm/in generator + downloadable SVG/PDF templates
    - **[2026 Coffee Barrier & Cost Benchmark Study](https://www.customcoffeepackaging.com/2026-specialty-coffee-packaging-barrier-and-cost-benchmark-report)** — ASTM OTR/WVTR lab targets & cupping shelf life
+   - **[Custom Coffee Bag Labels: 25-Size Dimensions & FDA 21 CFR 101 Spec](https://www.customcoffeepackaging.com/custom-coffee-bag-labels)** — exact front/back label dimensions (4 oz–5 lb), 24 mm CO₂ valve quiet ring, oil-proof BOPP vs. paper survival & direct-print TCO breakeven
+   - **[Custom 3-Side Seal Flat Coffee Pouches & Drip Sachets (6 Sizes)](https://www.customcoffeepackaging.com/custom-flat-coffee-pouches)** — full specification for all 6 `RV-FP-*.svg` sizes (`3.0"×3.75"` to `7.0"×10.0"`), `<0.03 OTR` pure AL N₂-flush barriers & USA DDP pricing
+   - **[5-Panel Specialty Coffee Bag Design & Prepress Blueprint](https://www.customcoffeepackaging.com/custom-coffee-bag-design)** — front/gusset/back retail hierarchy, Velvet Matte / Copper Foil / White-Ink rules & Digital vs. 9-color rotogravure setup
+   - **[Oil-Proof Kraft Stand-Up Coffee Pouches (8 Standard Sizes)](https://www.customcoffeepackaging.com/custom-kraft-stand-up-coffee-pouches)** — complete spec for all 8 `RV-SUP-*.svg` sizes in 207–267 µm Brown & White Kraft with 200% opaque white-ink underbase
 
 ---
 
