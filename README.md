@@ -23,6 +23,8 @@ Open-access structural packaging reference maintained by **[RoastVault Flexible 
    - **[Oil-Proof Kraft Stand-Up Coffee Pouches (8 Standard Sizes)](https://www.customcoffeepackaging.com/custom-kraft-stand-up-coffee-pouches)** — complete spec for all 8 `RV-SUP-*.svg` sizes in 207–267 µm Brown & White Kraft with 200% opaque white-ink underbase
    - **[Wholesale & Bulk Coffee Bags (12 oz–5 lb GMA Pallet DDP)](https://www.customcoffeepackaging.com/wholesale-coffee-bags)** — commercial roastery Ocean DDP tiers (`$0.41` 12 oz / `$0.87` 5 lb at 10k; `$0.23–$0.58` 25k+ gravure), 48"×40" GMA pallet carton cube & 20/80 split freight
    - **[Custom Kraft Tin-Tie Side-Gusset Coffee Bags (6 oz–5 lb)](https://www.customcoffeepackaging.com/kraft-tin-tie-coffee-bags)** — oil-proof Brown & White Kraft `RV-SG-*.svg` specs, flex-safe 12 µm VMPET cores, wire vs. metal-free polymer tin-ties & impulse top-seal rules
+   - **[Custom Coffee Bags With One-Way CO₂ Degassing Valve (4 oz–5 lb)](https://www.customcoffeepackaging.com/custom-coffee-bags-with-valve)** — 22 mm ultrasonic Swiss valves (`3.5–5.5 mbar`), `45 µm` ground-coffee filters, 100% all-PE `#4` valves & CO₂ off-gassing chemistry matrix
+   - **[Custom Coffee Tins & Tea Canisters vs. Valve Coffee Bags ROI](https://www.customcoffeepackaging.com/coffee-bags-vs-tin-cans-and-glass-jars-roaster-roi)** — 66%–84% unit savings, 10:1 pallet compression & 9 µm valve-free foil vs. rigid steel tins
 
 ---
 
