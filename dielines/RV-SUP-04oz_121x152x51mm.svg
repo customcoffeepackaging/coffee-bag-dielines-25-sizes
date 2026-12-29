@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340.00mm" height="436.00mm" viewBox="0 0 340.00 436.00">
+  <rect x="0" y="0" width="340.00" height="436.00" fill="#FFFFFF"/>
+
+  <rect id="Bleed_3mm" x="106.50" y="23.00" width="127.00" height="361.00" fill="none" stroke="#B45309" stroke-width="0.45" stroke-dasharray="4,2,1,2"/>
+
+  <g id="TechnicalZones">
+    <rect x="109.50" y="26.00" width="8.00" height="355.00" fill="#E2E8F0" fill-opacity="0.78"/>
+    <rect x="222.50" y="26.00" width="8.00" height="355.00" fill="#E2E8F0" fill-opacity="0.78"/>
+
+    <rect x="109.50" y="26.00" width="121.00" height="10.00" fill="#F3ECE2" fill-opacity="0.82"/>
+    <text x="170.00" y="32.80" font-size="2.88" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" fill="#57534E" text-anchor="middle">TOP HEAT-SEAL (10mm · OPEN END)</text>
+
+    <rect x="109.50" y="371.00" width="121.00" height="10.00" fill="#F3ECE2" fill-opacity="0.82"/>
+    <text x="170.00" y="377.80" font-size="2.63" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" fill="#57534E" text-anchor="middle">BACK OPEN-END SEAL (10mm · ROTATE 180°)</text>
+
+    <rect x="117.50" y="48.00" width="105.00" height="7.00" fill="#FEF3C7" stroke="#B45309" stroke-width="0.45" stroke-dasharray="2,1.5"/>
+    <text x="170.00" y="52.76" font-size="2.75" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" fill="#B45309" text-anchor="middle">PRESS-TO-CLOSE ZIPPER (22mm from top)</text>
+
+    <rect x="117.50" y="352.00" width="105.00" height="7.00" fill="#FEF3C7" stroke="#B45309" stroke-width="0.45" stroke-dasharray="2,1.5"/>
+    <text x="170.00" y="356.76" font-size="2.63" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#B45309" text-anchor="middle">ZIPPER TRACK (BACK)</text>
+
+    <polygon points="109.50,38.20 112.70,40.00 109.50,41.80" fill="#D97706"/>
+    <polygon points="230.50,38.20 227.30,40.00 230.50,41.80" fill="#D97706"/>
+    <polygon points="109.50,365.20 112.70,367.00 109.50,368.80" fill="#D97706"/>
+    <polygon points="230.50,365.20 227.30,367.00 230.50,368.80" fill="#D97706"/>
+    
+  </g>
+
+  <g id="SafeZones" fill="none" stroke="#15803D" stroke-width="0.4" stroke-dasharray="1.5,1.5">
+    <rect x="121.50" y="59.00" width="97.00" height="113.00"/>
+    <rect x="121.50" y="235.00" width="97.00" height="113.00"/>
+  </g>
+
+  <g id="FoldLines" fill="none" stroke="#1E3A2F" stroke-width="0.52" stroke-dasharray="3.5,2">
+    <line x1="109.50" y1="178.00" x2="230.50" y2="178.00"/>
+    <line x1="109.50" y1="203.50" x2="230.50" y2="203.50" stroke-dasharray="1.5,2"/>
+    <line x1="109.50" y1="229.00" x2="230.50" y2="229.00"/>
+    <path d="M 117.50,178.00 Q 170.00,195.85 222.50,178.00" stroke-dasharray="2,2" stroke="#64748B"/>
+    <path d="M 117.50,229.00 Q 170.00,211.15 222.50,229.00" stroke-dasharray="2,2" stroke="#64748B"/>
+  </g>
+
+  <rect id="CutLine" x="109.50" y="26.00" width="121.00" height="355.00" fill="none" stroke="#C81E1E" stroke-width="0.8"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1E293B">
+    <text x="170.00" y="126.32" font-size="4.65" font-weight="700">FRONT PANEL (UPRIGHT ↑)</text>
+    <text x="170.00" y="131.92" font-size="3.02" fill="#64748B">121 × 152 mm (4.76" × 5.98")</text>
+
+    <text x="170.00" y="205.30" font-size="3.78" font-weight="700">BOTTOM GUSSET (51mm = 2 × 25.5mm)</text>
+
+    <text x="170.00" y="298.92" font-size="4.65" font-weight="700">BACK PANEL (ROTATE 180° ↓)</text>
+    <text x="170.00" y="304.52" font-size="2.88" fill="#64748B">121 × 152 mm  |  Brew Guide / Barcode</text>
+  </g>
+
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="109.50" y1="15.00" x2="230.50" y2="15.00"/>
+    <line x1="109.50" y1="12.80" x2="109.50" y2="17.20"/>
+    <line x1="230.50" y1="12.80" x2="230.50" y2="17.20"/>
+    <polygon points="109.50,15.00 111.60,14.15 111.60,15.85"/>
+    <polygon points="230.50,15.00 228.40,14.15 228.40,15.85"/>
+    <rect x="148.96" y="12.55" width="42.08" height="4.69" fill="#FFFFFF" stroke="none"/>
+    <text x="170.00" y="16.16" font-size="3.4" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">WIDTH: 121mm (4.76")</text>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="95.50" y1="26.00" x2="95.50" y2="178.00"/>
+    <line x1="93.30" y1="26.00" x2="97.70" y2="26.00"/>
+    <line x1="93.30" y1="178.00" x2="97.70" y2="178.00"/>
+    <polygon points="95.50,26.00 94.65,28.10 96.35,28.10"/>
+    <polygon points="95.50,178.00 94.65,175.90 96.35,175.90"/>
+    <g transform="translate(95.50,102.00) rotate(-90)">
+      <rect x="-22.33" y="-2.38" width="44.66" height="4.55" fill="#FFFFFF" stroke="none"/>
+      <text x="0" y="1.12" font-size="3.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">FRONT H: 152mm (5.98")</text>
+    </g>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="95.50" y1="178.00" x2="95.50" y2="229.00"/>
+    <line x1="93.30" y1="178.00" x2="97.70" y2="178.00"/>
+    <line x1="93.30" y1="229.00" x2="97.70" y2="229.00"/>
+    <polygon points="95.50,178.00 94.65,180.10 96.35,180.10"/>
+    <polygon points="95.50,229.00 94.65,226.90 96.35,226.90"/>
+    <g transform="translate(95.50,203.50) rotate(-90)">
+      <rect x="-12.42" y="-2.23" width="24.83" height="4.28" fill="#FFFFFF" stroke="none"/>
+      <text x="0" y="1.05" font-size="3.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">GUSSET: 51mm</text>
+    </g>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="95.50" y1="229.00" x2="95.50" y2="381.00"/>
+    <line x1="93.30" y1="229.00" x2="97.70" y2="229.00"/>
+    <line x1="93.30" y1="381.00" x2="97.70" y2="381.00"/>
+    <polygon points="95.50,229.00 94.65,231.10 96.35,231.10"/>
+    <polygon points="95.50,381.00 94.65,378.90 96.35,378.90"/>
+    <g transform="translate(95.50,305.00) rotate(-90)">
+      <rect x="-14.01" y="-2.38" width="28.02" height="4.55" fill="#FFFFFF" stroke="none"/>
+      <text x="0" y="1.12" font-size="3.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">BACK H: 152mm</text>
+    </g>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="244.50" y1="26.00" x2="244.50" y2="381.00"/>
+    <line x1="242.30" y1="26.00" x2="246.70" y2="26.00"/>
+    <line x1="242.30" y1="381.00" x2="246.70" y2="381.00"/>
+    <polygon points="244.50,26.00 243.65,28.10 245.35,28.10"/>
+    <polygon points="244.50,381.00 243.65,378.90 245.35,378.90"/>
+    <g transform="translate(244.50,203.50) rotate(-90)">
+      <rect x="-32.46" y="-2.45" width="64.93" height="4.69" fill="#FFFFFF" stroke="none"/>
+      <text x="0" y="1.16" font-size="3.4" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">TOTAL UNFOLDED H: 355mm (13.98")</text>
+    </g>
+  </g>
+
+  
+  <g id="TitleBlock">
+    <rect x="8.00" y="395.00" width="324.00" height="33.00" rx="2.5" fill="#FAF6F0" stroke="#44403C" stroke-width="0.55"/>
+    <rect x="8.00" y="395.00" width="324.00" height="9.50" rx="2.5" fill="#1C1412"/>
+    <text x="14.00" y="401.40" font-size="4.38" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" fill="#F59E0B">ROASTVAULT STUDIO  |  1:1 CAD DIELINE  |  RV-CAD-SUP04</text>
+    <text x="326.00" y="401.40" font-size="3.05" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#E2E8F0" text-anchor="end">customcoffeepackaging.com  |  Specialty Coffee Packaging CAD</text>
+
+    <text x="14.00" y="410.20" font-size="3.53" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" fill="#0F172A">STAND-UP COFFEE POUCH (DOYPACK) — 2–4 oz Discovery Bag</text>
+    <text x="14.00" y="415.20" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#334155">Finished: 4.75" × 6.0" × 2.0" (121 × 152 × 51 mm)   |   Unfolded Web: 121 × 355 mm</text>
+    <text x="14.00" y="420.00" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#334155">Hardware: Press-to-Close Zipper · No Valve   |   Rec. Gauge: 127 µm (5.0 mil)</text>
+    <text x="14.00" y="424.60" font-size="2.72" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#64748B">CMYK · 300 DPI · Outline Fonts · 3mm Bleed · AI / Print-Ready PDF · Free Roastery Prepress Check: info@customcoffeepackaging.com</text>
+
+    <g transform="translate(240.52, 407.80)">
+      <line x1="0" y1="1.8" x2="8.5" y2="1.8" stroke="#C81E1E" stroke-width="0.85"/>
+      <text x="11" y="2.9" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Cut / Trim Line</text>
+      <line x1="0" y1="6.4" x2="8.5" y2="6.4" stroke="#1E3A2F" stroke-width="0.7" stroke-dasharray="3,1.8"/>
+      <text x="11" y="7.5" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Fold / Gusset Line</text>
+      <line x1="0" y1="11.0" x2="8.5" y2="11.0" stroke="#B45309" stroke-width="0.65" stroke-dasharray="3.5,1.8,1,1.8"/>
+      <text x="11" y="12.1" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">3mm Bleed Outline</text>
+      <line x1="0" y1="15.6" x2="8.5" y2="15.6" stroke="#15803D" stroke-width="0.65" stroke-dasharray="1.4,1.4"/>
+      <text x="11" y="16.7" font-size="2.95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Safe Artwork Zone</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360.00mm" height="264.00mm" viewBox="0 0 360.00 264.00">
+  <rect x="0" y="0" width="360.00" height="264.00" fill="#FFFFFF"/>
+
+  <rect id="Bleed_3mm" x="25.00" y="27.00" width="310.00" height="184.00" fill="none" stroke="#B45309" stroke-width="0.45" stroke-dasharray="4,2,1,2"/>
+
+  <g id="TechnicalZones">
+    <!-- Left, Center-Split, Right & Bottom 3-Side Heat Seals -->
+    <rect x="28.00" y="30.00" width="8.00" height="178.00" fill="#E2E8F0" fill-opacity="0.78"/>
+    <rect x="324.00" y="30.00" width="8.00" height="178.00" fill="#E2E8F0" fill-opacity="0.78"/>
+    <rect x="28.00" y="200.00" width="304.00" height="8.00" fill="#E2E8F0" fill-opacity="0.78"/>
+    <!-- Top Open-End Filling Heat Seal -->
+    <rect x="28.00" y="30.00" width="304.00" height="10.00" fill="#F3ECE2" fill-opacity="0.82"/>
+    <text x="180.00" y="36.80" font-size="2.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" fill="#57534E" text-anchor="middle">TOP HEAT-SEAL (10mm · OPEN END FOR FILLING)</text>
+    <text x="180.00" y="205.44" font-size="2.6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" fill="#475569" text-anchor="middle">BOTTOM HEAT-SEAL (8mm)</text>
+
+    <!-- Tear Notches -->
+    <polygon points="28.00,46.40 31.00,48.00 28.00,49.60" fill="#D97706"/>
+    <polygon points="332.00,46.40 329.00,48.00 332.00,49.60" fill="#D97706"/>
+    <line x1="36.00" y1="48.00" x2="324.00" y2="48.00" stroke="#D97706" stroke-width="0.35" stroke-dasharray="2,2"/>
+    <text x="104.00" y="46.50" font-size="2.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#B45309" text-anchor="middle">TEAR LINE (18mm)</text>
+  </g>
+
+  <g id="SafeZones" fill="none" stroke="#15803D" stroke-width="0.4" stroke-dasharray="1.5,1.5">
+    <rect x="39.00" y="52.00" width="138.00" height="145.00"/>
+    <rect x="183.00" y="52.00" width="138.00" height="145.00"/>
+  </g>
+
+  <g id="FoldLines" fill="none" stroke="#1E3A2F" stroke-width="0.55" stroke-dasharray="3.5,2">
+    <line x1="180.00" y1="30.00" x2="180.00" y2="208.00"/>
+  </g>
+
+  <rect id="CutLine" x="28.00" y="30.00" width="304.00" height="178.00" fill="none" stroke="#C81E1E" stroke-width="0.8"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1E293B">
+    <text x="104.00" y="126.12" font-size="4.80" font-weight="700">FRONT PANEL</text>
+    <text x="104.00" y="131.12" font-size="3.10" fill="#64748B">152 × 178 mm (5.98" × 7.01")</text>
+    <text x="104.00" y="135.62" font-size="2.60" fill="#16A34A">3-Side Seal Flat Pouch · Open Top for Filling</text>
+
+    <text x="256.00" y="126.12" font-size="4.80" font-weight="700">BACK PANEL</text>
+    <text x="256.00" y="131.12" font-size="3.10" fill="#64748B">152 × 178 mm (Side Fold)</text>
+    <text x="256.00" y="135.62" font-size="2.60" fill="#64748B">Brew Instructions / Origin / Barcode</text>
+  </g>
+
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="28.00" y1="21.00" x2="180.00" y2="21.00"/>
+    <line x1="28.00" y1="18.80" x2="28.00" y2="23.20"/>
+    <line x1="180.00" y1="18.80" x2="180.00" y2="23.20"/>
+    <polygon points="28.00,21.00 30.10,20.15 30.10,21.85"/>
+    <polygon points="180.00,21.00 177.90,20.15 177.90,21.85"/>
+    <rect x="84.64" y="18.77" width="38.72" height="4.28" fill="#FFFFFF" stroke="none"/>
+    <text x="104.00" y="22.05" font-size="3.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">FRONT: 152mm (5.98")</text>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="180.00" y1="21.00" x2="332.00" y2="21.00"/>
+    <line x1="180.00" y1="18.80" x2="180.00" y2="23.20"/>
+    <line x1="332.00" y1="18.80" x2="332.00" y2="23.20"/>
+    <polygon points="180.00,21.00 182.10,20.15 182.10,21.85"/>
+    <polygon points="332.00,21.00 329.90,20.15 329.90,21.85"/>
+    <rect x="237.51" y="18.77" width="36.98" height="4.28" fill="#FFFFFF" stroke="none"/>
+    <text x="256.00" y="22.05" font-size="3.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">BACK: 152mm (5.98")</text>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="28.00" y1="11.50" x2="332.00" y2="11.50"/>
+    <line x1="28.00" y1="9.30" x2="28.00" y2="13.70"/>
+    <line x1="332.00" y1="9.30" x2="332.00" y2="13.70"/>
+    <polygon points="28.00,11.50 30.10,10.65 30.10,12.35"/>
+    <polygon points="332.00,11.50 329.90,10.65 329.90,12.35"/>
+    <rect x="144.74" y="9.12" width="70.53" height="4.55" fill="#FFFFFF" stroke="none"/>
+    <text x="180.00" y="12.62" font-size="3.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">TOTAL UNFOLDED WIDTH: 304mm (11.97")</text>
+  </g>
+  
+  <g stroke="#334155" stroke-width="0.32" fill="#334155">
+    <line x1="16.00" y1="30.00" x2="16.00" y2="208.00"/>
+    <line x1="13.80" y1="30.00" x2="18.20" y2="30.00"/>
+    <line x1="13.80" y1="208.00" x2="18.20" y2="208.00"/>
+    <polygon points="16.00,30.00 15.15,32.10 16.85,32.10"/>
+    <polygon points="16.00,208.00 15.15,205.90 16.85,205.90"/>
+    <g transform="translate(16.00,119.00) rotate(-90)">
+      <rect x="-20.82" y="-2.30" width="41.63" height="4.42" fill="#FFFFFF" stroke="none"/>
+      <text x="0" y="1.09" font-size="3.2" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" text-anchor="middle" stroke="none">HEIGHT: 178mm (7.01")</text>
+    </g>
+  </g>
+
+  
+  <g id="TitleBlock">
+    <rect x="8.00" y="223.00" width="344.00" height="33.00" rx="2.5" fill="#FAF6F0" stroke="#44403C" stroke-width="0.55"/>
+    <rect x="8.00" y="223.00" width="344.00" height="9.50" rx="2.5" fill="#1C1412"/>
+    <text x="14.00" y="229.40" font-size="4.60" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" fill="#F59E0B">ROASTVAULT STUDIO  |  1:1 CAD DIELINE  |  RV-CAD-FP04</text>
+    <text x="346.00" y="229.40" font-size="3.20" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#E2E8F0" text-anchor="end">customcoffeepackaging.com  |  Specialty Coffee Packaging CAD</text>
+
+    <text x="14.00" y="238.20" font-size="3.70" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" fill="#0F172A">3-SIDE SEAL FLAT / DRIP COFFEE SACHET — 3–4 oz Tasting Flat</text>
+    <text x="14.00" y="243.20" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#334155">Finished: 6.0" × 7.0" (152 × 178 mm)   |   Unfolded Web: 304 × 178 mm</text>
+    <text x="14.00" y="248.00" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#334155">Hardware: 3-Side Seal · Dual Tear Notches   |   Rec. Gauge: 127 µm (5.0 mil)</text>
+    <text x="14.00" y="252.60" font-size="2.85" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#64748B">CMYK · 300 DPI · Outline Fonts · 3mm Bleed · AI / Print-Ready PDF · Free Roastery Prepress Check: info@customcoffeepackaging.com</text>
+
+    <g transform="translate(256.00, 235.80)">
+      <line x1="0" y1="1.8" x2="8.5" y2="1.8" stroke="#C81E1E" stroke-width="0.85"/>
+      <text x="11" y="2.9" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Cut / Trim Line</text>
+      <line x1="0" y1="6.4" x2="8.5" y2="6.4" stroke="#1E3A2F" stroke-width="0.7" stroke-dasharray="3,1.8"/>
+      <text x="11" y="7.5" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Fold / Gusset Line</text>
+      <line x1="0" y1="11.0" x2="8.5" y2="11.0" stroke="#B45309" stroke-width="0.65" stroke-dasharray="3.5,1.8,1,1.8"/>
+      <text x="11" y="12.1" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">3mm Bleed Outline</text>
+      <line x1="0" y1="15.6" x2="8.5" y2="15.6" stroke="#15803D" stroke-width="0.65" stroke-dasharray="1.4,1.4"/>
+      <text x="11" y="16.7" font-size="3.10" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F172A">Safe Artwork Zone</text>
+    </g>
+  </g>
+</svg>
