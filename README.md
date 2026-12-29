@@ -21,6 +21,8 @@ Open-access structural packaging reference maintained by **[RoastVault Flexible 
    - **[Custom 3-Side Seal Flat Coffee Pouches & Drip Sachets (6 Sizes)](https://www.customcoffeepackaging.com/custom-flat-coffee-pouches)** — full specification for all 6 `RV-FP-*.svg` sizes (`3.0"×3.75"` to `7.0"×10.0"`), `<0.03 OTR` pure AL N₂-flush barriers & USA DDP pricing
    - **[5-Panel Specialty Coffee Bag Design & Prepress Blueprint](https://www.customcoffeepackaging.com/custom-coffee-bag-design)** — front/gusset/back retail hierarchy, Velvet Matte / Copper Foil / White-Ink rules & Digital vs. 9-color rotogravure setup
    - **[Oil-Proof Kraft Stand-Up Coffee Pouches (8 Standard Sizes)](https://www.customcoffeepackaging.com/custom-kraft-stand-up-coffee-pouches)** — complete spec for all 8 `RV-SUP-*.svg` sizes in 207–267 µm Brown & White Kraft with 200% opaque white-ink underbase
+   - **[Wholesale & Bulk Coffee Bags (12 oz–5 lb GMA Pallet DDP)](https://www.customcoffeepackaging.com/wholesale-coffee-bags)** — commercial roastery Ocean DDP tiers (`$0.41` 12 oz / `$0.87` 5 lb at 10k; `$0.23–$0.58` 25k+ gravure), 48"×40" GMA pallet carton cube & 20/80 split freight
+   - **[Custom Kraft Tin-Tie Side-Gusset Coffee Bags (6 oz–5 lb)](https://www.customcoffeepackaging.com/kraft-tin-tie-coffee-bags)** — oil-proof Brown & White Kraft `RV-SG-*.svg` specs, flex-safe 12 µm VMPET cores, wire vs. metal-free polymer tin-ties & impulse top-seal rules
 
 ---
 
