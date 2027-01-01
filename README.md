@@ -26,6 +26,8 @@ Open-access structural packaging reference maintained by **[RoastVault Flexible 
    - **[Custom Coffee Bags With One-Way CO₂ Degassing Valve (4 oz–5 lb)](https://www.customcoffeepackaging.com/custom-coffee-bags-with-valve)** — 22 mm ultrasonic Swiss valves (`3.5–5.5 mbar`), `45 µm` ground-coffee filters, 100% all-PE `#4` valves & CO₂ off-gassing chemistry matrix
    - **[Custom Coffee Tins & Tea Canisters vs. Valve Coffee Bags ROI](https://www.customcoffeepackaging.com/coffee-bags-vs-tin-cans-and-glass-jars-roaster-roi)** — 66%–84% unit savings, 10:1 pallet compression & 9 µm valve-free foil vs. rigid steel tins
    - **[Blank Coffee Bags vs. Direct Printed (True 2026 Unit Cost & Label Math)](https://www.customcoffeepackaging.com/blank-coffee-bags)** — Breaks down true landed unit cost of blank stock pouches + pressure-sensitive labels + hand-labeling labor ($0.86–$1.20/bag) vs. direct digital printing (100+ MOQ, $0 plates) and rotogravure (5,000+ MOQ).
+   - **[Custom Coffee Bag Manufacturer & Direct Packaging Supplier](https://www.customcoffeepackaging.com/coffee-bag-manufacturer)** — Direct dual-track converter benchmark (HP Indigo 100-MOQ digital + 9-color rotogravure 5,000+ MOQ), 6-gate ASTM OTR/WVTR/ultrasonic valve QA lab matrix, FDA 21 CFR 177.1520 / Prop 65 / PFAS-free compliance docs & USA/Canada DDP pricing.
+
 
 
 ---
