@@ -1,4 +1,6 @@
 # 25 Standard Coffee Bag 1:1 CAD Dielines & 2026 Barrier/DDP Benchmark Dataset (CC BY 4.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25860652.svg)](https://doi.org/10.5281/zenodo.25860652)
+
 
 Open-access structural packaging reference maintained by **[RoastVault Flexible Packaging](https://www.customcoffeepackaging.com/)** for specialty coffee roasters, packaging designers, and co-packers across North America.
 
